@@ -1,3 +1,5 @@
+> **Archived — End of Life:** This 2019–2023 TensorFlow 2 `TPUStrategy` Colab example is archived read-only. For modern Korean LLM fine-tuning and serving, see [hyeonsangjeon/tune-shrink-serve](https://github.com/hyeonsangjeon/tune-shrink-serve).
+
 # colab-tensorflow-tpu-example
 colab-tensorflow-tpu-example
 
